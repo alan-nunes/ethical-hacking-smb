@@ -1,0 +1,15 @@
+admin
+administrator
+root
+msfadmin
+user
+guest
+support
+backup
+operator
+service
+test
+sysadmin
+ti
+financeiro
+rh
